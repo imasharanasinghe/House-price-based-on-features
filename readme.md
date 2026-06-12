@@ -19,6 +19,7 @@ NumPy
 Scikit-learn
 Matplotlib
 Seaborn
+
 📁 Project Workflow
 Data Cleaning
 Exploratory Data Analysis
@@ -26,26 +27,27 @@ Feature Engineering
 Model Training
 Model Evaluation
 Model Optimization
+
 🤖 Models Used
 Linear Regression
 Decision Tree Regressor
 Random Forest Regressor (Best Model)
+
 📈 Results
 Best Model: Random Forest Regressor
 Evaluation Metric: R² Score
 Final Model selected after comparison
+
 💡 Key Insights
 Area strongly influences house price
 Air conditioning increases property value
 Furnishing status affects pricing
+
 🚀 How to Run Project
 pip install -r requirements.txt
 
 Run notebook:
-
 house_price_prediction.ipynb
-👨‍💻 Author
-
 Your Name
 
 📌 Future Improvements
